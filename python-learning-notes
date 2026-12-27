@@ -1,0 +1,706 @@
+Python Programming – Complete Basic Notes
+
+Author: Bhagyashree Kumbar
+Purpose: Python Learning and Revision
+Goal: AI Engineer / GenAI Engineer
+
+---
+
+1. Introduction to Python
+
+Python is a high-level, interpreted, general-purpose programming language.
+
+Features of Python
+
+- Easy to learn and read.
+- Simple syntax.
+- Open-source.
+- Object-oriented.
+- Large library ecosystem.
+- Used in AI, ML, Data Science and Web Development.
+
+Applications
+
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Automation
+- Web Development
+- Data Analysis
+
+---
+
+2. Variables
+
+Variables are used to store data.
+
+name = "Shree"
+age = 21
+salary = 25000
+height = 5.4
+
+print(name)
+print(age)
+
+Variable naming rules
+
+- Cannot start with a number.
+- Cannot contain spaces.
+- Can contain letters, numbers and underscores.
+- Python is case-sensitive.
+
+---
+
+3. Data Types
+
+Data types define the type of data stored in a variable.
+
+Data Type| Description| Example
+int| Integer numbers| 10
+float| Decimal numbers| 10.5
+str| Text| "Python"
+bool| True or False| True
+list| Mutable collection| [1, 2, 3]
+tuple| Immutable collection| (1, 2, 3)
+dict| Key-value pairs| {"name": "Shree"}
+set| Unique elements| {1, 2, 3}
+
+Check data type:
+
+x = 10
+print(type(x))
+
+---
+
+4. Type Casting
+
+Converting one data type into another is called type casting.
+
+x = "100"
+
+print(int(x))
+print(float(x))
+print(str(100))
+
+Common functions:
+
+- "int()" – Integer conversion
+- "float()" – Float conversion
+- "str()" – String conversion
+- "bool()" – Boolean conversion
+
+---
+
+5. Operators
+
+Arithmetic Operators
+
+Operator| Meaning
++| Addition
+-| Subtraction
+*| Multiplication
+/| Division
+//| Floor division
+%| Modulus
+**| Exponentiation
+
+Comparison Operators
+
+- "==" Equal to
+- "!=" Not equal
+- ">" Greater than
+- "<" Less than
+- ">=" Greater than or equal
+- "<=" Less than or equal
+
+Logical Operators
+
+- "and" – Both conditions true
+- "or" – At least one condition true
+- "not" – Reverses a condition
+
+Assignment Operators
+
+- "=" Assignment
+- "+=" Add and assign
+- "-=" Subtract and assign
+- "*=" Multiply and assign
+- "/=" Divide and assign
+
+---
+
+6. Strings
+
+A string is a sequence of characters enclosed in quotation marks.
+
+name = "Python Programming"
+
+print(name.upper())
+print(name.lower())
+print(name.capitalize())
+print(len(name))
+print(name[0])
+print(name[0:6])
+
+Important String Methods
+
+Method| Purpose
+upper()| Uppercase
+lower()| Lowercase
+strip()| Remove surrounding whitespace
+replace()| Replace text
+split()| Split string
+find()| Find substring
+startswith()| Check starting text
+endswith()| Check ending text
+len()| Find length
+
+String Formatting
+
+name = "Shree"
+age = 21
+
+print(f"My name is {name} and age is {age}")
+
+---
+
+7. Lists
+
+A list stores multiple elements in a single variable.
+
+Lists are ordered, mutable and allow duplicates.
+
+fruits = ["Apple", "Banana", "Mango"]
+
+fruits.append("Orange")
+fruits.insert(1, "Grapes")
+fruits.remove("Banana")
+
+print(fruits)
+
+Important List Methods
+
+- "append()" – Add element
+- "insert()" – Insert element
+- "remove()" – Remove specified element
+- "pop()" – Remove and return element
+- "sort()" – Sort elements
+- "reverse()" – Reverse elements
+- "index()" – Find element position
+- "count()" – Count occurrences
+- "len()" – Find length
+
+---
+
+8. Tuples
+
+A tuple stores multiple values and cannot be changed after creation.
+
+numbers = (10, 20, 30, 40)
+
+print(numbers[0])
+print(len(numbers))
+
+Important methods:
+
+- "count()"
+- "index()"
+
+List vs Tuple:
+
+- List: Mutable, uses "[]".
+- Tuple: Immutable, uses "()".
+
+---
+
+9. Dictionaries
+
+A dictionary stores data in key-value pairs.
+
+student = {
+    "name": "Shree",
+    "age": 21,
+    "course": "B.Tech"
+}
+
+print(student["name"])
+
+student["city"] = "Mysuru"
+student["age"] = 22
+
+Important Dictionary Methods
+
+- "keys()" – Returns keys
+- "values()" – Returns values
+- "items()" – Returns key-value pairs
+- "get()" – Gets a value safely
+- "update()" – Updates dictionary
+- "pop()" – Removes an item
+
+---
+
+10. Sets
+
+A set stores unique elements.
+
+numbers = {10, 20, 30, 10}
+
+numbers.add(40)
+numbers.remove(20)
+
+print(numbers)
+
+Set Operations
+
+- "union()" – Combines sets
+- "intersection()" – Common elements
+- "difference()" – Different elements
+- "issubset()" – Checks subset
+
+---
+
+11. Conditional Statements
+
+Conditional statements are used for decision-making.
+
+If Statement
+
+age = 21
+
+if age >= 18:
+    print("Eligible")
+
+If-Else Statement
+
+number = 10
+
+if number > 0:
+    print("Positive")
+else:
+    print("Negative or zero")
+
+If-Elif-Else
+
+marks = 85
+
+if marks >= 90:
+    print("Grade A")
+elif marks >= 75:
+    print("Grade B")
+else:
+    print("Grade C")
+
+---
+
+12. Loops
+
+Loops execute code repeatedly.
+
+For Loop
+
+for i in range(1, 6):
+    print(i)
+
+While Loop
+
+i = 1
+
+while i <= 5:
+    print(i)
+    i += 1
+
+Loop Control Statements
+
+- "break" – Stops loop.
+- "continue" – Skips current iteration.
+- "pass" – Placeholder statement.
+
+---
+
+13. Functions
+
+A function is a reusable block of code.
+
+def greet():
+    print("Hello Python")
+
+greet()
+
+Function with Parameters
+
+def add(a, b):
+    return a + b
+
+print(add(10, 20))
+
+Types of Arguments
+
+1. Positional arguments
+2. Keyword arguments
+3. Default arguments
+4. Variable-length arguments
+
+*args
+
+Accepts multiple positional arguments.
+
+def add(*numbers):
+    return sum(numbers)
+
+print(add(10, 20, 30))
+
+**kwargs
+
+Accepts multiple keyword arguments.
+
+def student(**details):
+    print(details)
+
+student(name="Shree", age=21)
+
+Return vs Print
+
+- "print()" displays output.
+- "return" sends a value back to the caller.
+- A function without an explicit return returns "None".
+
+---
+
+14. Lambda Functions
+
+A lambda is a small anonymous function.
+
+square = lambda x: x * x
+
+print(square(5))
+
+Output: "25"
+
+---
+
+15. Map, Filter and Reduce
+
+Map
+
+Applies a function to every element.
+
+numbers = [1, 2, 3, 4]
+
+result = list(map(lambda x: x * 2, numbers))
+
+print(result)
+
+Filter
+
+Filters elements based on a condition.
+
+numbers = [1, 2, 3, 4, 5, 6]
+
+result = list(filter(lambda x: x % 2 == 0, numbers))
+
+print(result)
+
+Reduce
+
+Reduces a sequence to a single value.
+
+from functools import reduce
+
+numbers = [1, 2, 3, 4]
+
+result = reduce(lambda a, b: a + b, numbers)
+
+print(result)
+
+---
+
+16. Modules
+
+A module is a Python file containing reusable functions, classes or variables.
+
+Import Module
+
+import math
+
+print(math.sqrt(25))
+
+Common Python Modules
+
+Module| Purpose
+math| Mathematical operations
+random| Random values
+datetime| Date and time
+os| Operating system operations
+sys| Python system utilities
+statistics| Statistical calculations
+json| JSON data handling
+re| Regular expressions
+
+Import Methods
+
+import math
+
+from math import sqrt
+
+import math as m
+
+Create Your Own Module
+
+File: "calculator.py"
+
+def add(a, b):
+    return a + b
+
+File: "main.py"
+
+import calculator
+
+print(calculator.add(10, 20))
+
+---
+
+17. Exception Handling
+
+Exception handling manages runtime errors without unexpectedly stopping a program.
+
+Try-Except
+
+try:
+    number = int(input("Enter number: "))
+    print(number)
+except ValueError:
+    print("Please enter a valid number")
+
+Finally
+
+try:
+    print(10 / 2)
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+finally:
+    print("Program completed")
+
+Important Keywords
+
+- "try" – Code that may cause an exception.
+- "except" – Handles an exception.
+- "else" – Runs if no exception occurs.
+- "finally" – Runs whether an exception occurs or not.
+- "raise" – Raises an exception manually.
+
+---
+
+18. File Handling
+
+File handling allows reading and writing files.
+
+Read a File
+
+with open("data.txt", "r") as file:
+    content = file.read()
+    print(content)
+
+Write a File
+
+with open("data.txt", "w") as file:
+    file.write("Hello Python")
+
+File Modes
+
+Mode| Purpose
+r| Read
+w| Write (overwrites existing content)
+a| Append
+x| Create a new file
+rb| Read binary
+wb| Write binary
+
+---
+
+19. Object-Oriented Programming (OOP)
+
+OOP is a programming approach based on classes and objects.
+
+Class
+
+A class is a blueprint for creating objects.
+
+Object
+
+An object is an instance of a class.
+
+class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def display(self):
+        print(self.name, self.age)
+
+student1 = Student("Shree", 21)
+
+student1.display()
+
+Important OOP Concepts
+
+1. Class: Blueprint for objects.
+2. Object: Instance of a class.
+3. Constructor: "__init__()" initializes an object.
+4. Self: Refers to the current instance.
+5. Inheritance: One class inherits another class.
+6. Encapsulation: Bundling data and methods together.
+7. Polymorphism: Same interface, different implementations.
+8. Abstraction: Hiding implementation details.
+
+---
+
+20. List Comprehension
+
+List comprehension creates a list in a concise way.
+
+numbers = [1, 2, 3, 4, 5]
+
+squares = [x * x for x in numbers]
+
+print(squares)
+
+Output: "[1, 4, 9, 16, 25]"
+
+With condition:
+
+even = [x for x in range(10) if x % 2 == 0]
+
+print(even)
+
+---
+
+21. Iterators and Generators
+
+Iterator
+
+An iterator returns elements one at a time.
+
+numbers = [10, 20, 30]
+
+it = iter(numbers)
+
+print(next(it))
+print(next(it))
+
+Generator
+
+A generator produces values one at a time using "yield".
+
+def count():
+    yield 1
+    yield 2
+    yield 3
+
+for number in count():
+    print(number)
+
+Generators can be useful for memory-efficient processing of large datasets.
+
+---
+
+22. Useful Built-in Functions
+
+Function| Purpose
+print()| Display output
+input()| Accept user input
+type()| Check data type
+len()| Find length
+range()| Generate number sequence
+sum()| Calculate sum
+max()| Maximum value
+min()| Minimum value
+sorted()| Return sorted list
+enumerate()| Get index and value
+zip()| Combine iterables
+isinstance()| Check object type
+abs()| Absolute value
+round()| Round a number
+
+---
+
+23. Python Concepts Important for AI Engineering
+
+The following concepts are especially useful for AI and GenAI development:
+
+Python Concept| AI Application
+Functions| Reusable AI processing
+Dictionaries| JSON and API responses
+Lists| Dataset handling
+Loops| Data processing
+Exception Handling| Error management
+File Handling| Reading PDF and text files
+OOP| Building AI application architecture
+Modules| Organizing project code
+Lambda and Map| Data transformations
+Generators| Processing large datasets
+JSON| Working with LLM API responses
+
+Important AI/ML Python Libraries
+
+Library| Purpose
+NumPy| Numerical computing
+Pandas| Data analysis
+Matplotlib| Data visualization
+Scikit-learn| Machine Learning
+TensorFlow| Deep Learning
+PyTorch| Deep Learning
+Transformers| Pretrained AI models
+LangChain| LLM application development
+FastAPI| Building APIs
+Streamlit| Building AI web applications
+
+---
+
+24. Python Best Practices
+
+1. Use meaningful variable names.
+2. Follow proper indentation.
+3. Write reusable functions.
+4. Avoid unnecessary code repetition.
+5. Use exception handling.
+6. Keep code organized into modules.
+7. Add comments where useful.
+8. Follow PEP 8 coding conventions.
+9. Use virtual environments for projects.
+10. Never upload API keys or passwords to GitHub.
+
+---
+
+25. Practice Programs
+
+Practice these programs to improve Python skills:
+
+1. Reverse a string.
+2. Check palindrome.
+3. Find factorial of a number.
+4. Check prime number.
+5. Find Fibonacci series.
+6. Find largest number in a list.
+7. Remove duplicates from a list.
+8. Count vowels in a string.
+9. Find the second-largest number.
+10. Count word frequency using a dictionary.
+11. Create a calculator using functions.
+12. Create a student marks management system.
+13. Read and write a text file.
+14. Create a class for student details.
+15. Handle division-by-zero errors.
+
+---
+
+Conclusion
+
+Python is one of the most important programming languages for Artificial Intelligence, Machine Learning and Generative AI.
+
+These notes cover Python fundamentals and commonly used intermediate concepts.
+
+My Learning Goal: Become confident in Python programming and build real-world AI applications.
+
+Keep learning, practising and building projects!
+
+#Python #PythonProgramming #AIEngineer #GenAI #MachineLearning #LearningJourney
